@@ -6,7 +6,7 @@ TestReporter is an application that collects, parses and stores xml-formatted re
 
 1. Java
 2. Junit
-3. Database and ORM (Not decided yet)
+3. Storing xml files in a file system
 4. Rest Assured
 3. Angular 4
 4. WebPack
